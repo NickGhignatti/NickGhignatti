@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Ghignatti Nicol&#242;'s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 15, Total Commits  (last year) : 1130, Total PRs: 840, Total Issues: 327, Contributed to (last year): 8</desc>
+        <desc id="descId">Total Stars Earned: 15, Total Commits  (last year) : 1146, Total PRs: 868, Total Issues: 367, Contributed to (last year): 8</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 83.96563838073779;
+        stroke-dashoffset: 83.88461925033755;
       }
     }
   
@@ -192,7 +192,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs"
-      >840</text>
+      >868</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -207,7 +207,7 @@
         x="219.01"
         y="12.5"
         data-testid="issues"
-      >327</text>
+      >367</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
